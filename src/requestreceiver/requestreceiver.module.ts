@@ -1,9 +1,11 @@
 import { Module } from '@nestjs/common';
-import { RequestreceiverController } from './requestreceiver.controller';
-import { RequestreceiverService } from './requestreceiver.service';
+import { RequestReceiverController } from './requestreceiver.controller';
+import { RequestReceiverService } from './requestreceiver.service';
+import {HttpModule} from '@nestjs/axios';
 
 @Module({
-  controllers: [RequestreceiverController],
-  providers: [RequestreceiverService]
+  imports: [HttpModule],
+  controllers: [RequestReceiverController],
+  providers: [RequestReceiverService]
 })
 export class RequestreceiverModule {}

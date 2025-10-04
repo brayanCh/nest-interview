@@ -1,15 +1,15 @@
 import { Test, TestingModule } from '@nestjs/testing';
-import { RequestreceiverController } from './requestreceiver.controller';
+import { RequestReceiverController } from './requestreceiver.controller';
 
 describe('RequestreceiverController', () => {
-  let controller: RequestreceiverController;
+  let controller: RequestReceiverController;
 
   beforeEach(async () => {
     const module: TestingModule = await Test.createTestingModule({
-      controllers: [RequestreceiverController],
+      controllers: [RequestReceiverController],
     }).compile();
 
-    controller = module.get<RequestreceiverController>(RequestreceiverController);
+    controller = module.get<RequestReceiverController>(RequestReceiverController);
   });
 
   it('should be defined', () => {
