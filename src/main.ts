@@ -10,6 +10,6 @@ async function bootstrap() {
         methods: "GET,PUT,POST",
       }
     });
-  await app.listen(process.env.PORT ?? 25000);
+  await app.listen(process.env.PORT ?? 25000, "0.0.0.0");
 }
 bootstrap();

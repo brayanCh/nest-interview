@@ -46,10 +46,7 @@ export class RequestReceiverService {
 
     if (cachedResult) {
       this.logger.log(`Cache hit for key: ${cacheKey}`);
-      return {
-        ...cachedResult,
-        cached: true,
-      };
+      return cachedResult;
     }
 
     this.logger.log(`Cache miss for key: ${cacheKey}`);
@@ -65,7 +62,6 @@ export class RequestReceiverService {
 
       const result: GeoProcessResponseDto = {
         ...response.data,
-        cached: false,
       };
 
       // Store in cache
